@@ -7,7 +7,7 @@ function Profile() {
   if (!user) return <h2>Not logged in</h2>;
   return (
     <div>
-      <h1>Profile:{user}</h1>
+      <h1>Profile:{user.username}</h1>
     </div>
   );
 }
