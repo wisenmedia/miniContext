@@ -6,7 +6,9 @@ function App() {
   return (
     <UserContextProvider>
       <div>
-        <h1 className="bg-green-400">React Context</h1>
+        <h1 className="text-gray-700 font-semibold p-6 text-center">
+          React Context
+        </h1>
         <Login />
         <Profile />
       </div>
